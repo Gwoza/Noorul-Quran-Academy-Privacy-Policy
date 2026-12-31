@@ -4,13 +4,17 @@ This public repository hosts the privacy policy webpage for **Noorul Qur’an Ac
 
 ## Public privacy policy
 
-Once GitHub Pages is enabled and deployment has completed, the policy will be available at:
+The policy is published at:
 
 **https://gwoza.github.io/Noorul-Quran-Academy-Privacy-Policy/**
 
 Do not submit this URL to Google Play until the published page has been opened over HTTPS and checked in a signed-out/private browser session.
 
-## Enable GitHub Pages
+## If the page returns 404
+
+The site is configured to publish the `main` branch from the repository root, where `index.html` is located. If the URL returns 404, open **Settings → Pages**, confirm **Deploy from a branch**, **main**, and **/(root)**, then save and wait for the Pages build/deployment to complete. A new commit to `main` also triggers a branch-based Pages build.
+
+## GitHub Pages setup
 
 1. Open this repository's **Settings**.
 2. Select **Pages** under **Code and automation**.
